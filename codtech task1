@@ -1,0 +1,54 @@
+Name : Dolly singh
+Company : Codtech IT solution
+ID : CITS3215
+Domain : C Programming
+Duration : 4 Weeks
+Internship period : 03 June 2026 - 01 July 2026
+# Scientific Calculator in C
+
+## Overview
+
+This project is a menu-driven Scientific Calculator developed in the C programming language. It performs both basic arithmetic operations and advanced mathematical functions using the standard C library and the math library (`math.h`).
+
+The calculator provides an interactive command-line interface where users can select an operation from a menu and enter the required values. The program then computes and displays the result instantly.
+
+## Features
+
+* Addition of two numbers
+* Subtraction of two numbers
+* Multiplication of two numbers
+* Division with division-by-zero handling
+* Power calculation (`x^y`)
+* Square root calculation
+* Sine function
+* Cosine function
+* Tangent function
+* Natural logarithm (`ln`)
+* Base-10 logarithm (`log10`)
+* User-friendly menu-driven interface
+* Input validation for mathematical errors
+
+## Technologies Used
+
+* C Programming Language
+* Standard Input/Output Library (`stdio.h`)
+* Mathematics Library (`math.h`)
+
+## Working Principle
+
+The program uses a `do-while` loop to repeatedly display a menu of available operations. Users select an operation by entering a corresponding number. A `switch-case` statement processes the selected option and executes the appropriate mathematical function. The program continues running until the user chooses the exit option.
+
+## Learning Objectives
+
+This project helps in understanding:
+
+* Conditional statements (`switch-case`)
+* Looping constructs (`do-while`)
+* Functions from the C Math Library
+* User input and output handling
+* Error handling in mathematical computations
+* Menu-driven program design
+
+## Conclusion
+
+The Scientific Calculator demonstrates the practical application of C programming concepts and mathematical functions. It serves as a beginner-friendly project for learning how to build interactive console applications.
